@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.fdmgroup.rbc.stepdefinitions.TestRunner" time="135.004" tests="23" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/ramyanchelva/Desktop/rbc-selenium-project/target/test-classes:/Users/ramyanchelva/Desktop/rbc-selenium-project/target/classes:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-java/4.21.0/selenium-java-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-api/4.21.0/selenium-api-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.21.0/selenium-chrome-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.21.0/selenium-chromium-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-json/4.21.0/selenium-json-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.21.0/selenium-manager-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v123/4.21.0/selenium-devtools-v123-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v124/4.21.0/selenium-devtools-v124-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v125/4.21.0/selenium-devtools-v125-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.21.0/selenium-devtools-v85-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.21.0/selenium-edge-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.21.0/selenium-firefox-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-http/4.21.0/selenium-http-4.21.0.jar:/Users/ramyanchelva/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.21.0/selenium-ie-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.21.0/selenium-remote-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/com/google/guava/guava/33.2.0-jre/guava-33.2.0-jre.jar:/Users/ramyanchelva/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/ramyanchelva/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/ramyanchelva/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/ramyanchelva/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/Users/ramyanchelva/.m2/repository/com/google/errorprone/error_prone_annotations/2.26.1/error_prone_annotations-2.26.1.jar:/Users/ramyanchelva/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-api/1.38.0/opentelemetry-api-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-context/1.38.0/opentelemetry-context-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.38.0/opentelemetry-exporter-logging-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.38.0/opentelemetry-sdk-common-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.38.0/opentelemetry-sdk-extension-autoconfigure-spi-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.38.0/opentelemetry-sdk-extension-autoconfigure-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.38.0-alpha/opentelemetry-api-incubator-1.38.0-alpha.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.38.0/opentelemetry-sdk-trace-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.38.0/opentelemetry-sdk-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.38.0/opentelemetry-sdk-metrics-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.38.0/opentelemetry-sdk-logs-1.38.0.jar:/Users/ramyanchelva/.m2/repository/net/bytebuddy/byte-buddy/1.14.15/byte-buddy-1.14.15.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-os/4.21.0/selenium-os-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.21.0/selenium-safari-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-support/4.21.0/selenium-support-4.21.0.jar:/Users/ramyanchelva/.m2/repository/io/github/bonigarcia/webdrivermanager/5.8.0/webdrivermanager-5.8.0.jar:/Users/ramyanchelva/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/ramyanchelva/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java/3.3.6/docker-java-3.3.6.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java-core/3.3.6/docker-java-core-3.3.6.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java-api/3.3.6/docker-java-api-3.3.6.jar:/Users/ramyanchelva/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/ramyanchelva/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/ramyanchelva/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/ramyanchelva/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/ramyanchelva/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/ramyanchelva/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/ramyanchelva/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.6/docker-java-transport-httpclient5-3.3.6.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java-transport/3.3.6/docker-java-transport-3.3.6.jar:/Users/ramyanchelva/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/ramyanchelva/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/ramyanchelva/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/ramyanchelva/.m2/repository/org/apache/commons/commons-compress/1.26.1/commons-compress-1.26.1.jar:/Users/ramyanchelva/.m2/repository/commons-codec/commons-codec/1.16.1/commons-codec-1.16.1.jar:/Users/ramyanchelva/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/ramyanchelva/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/ramyanchelva/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/ramyanchelva/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/ramyanchelva/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/ramyanchelva/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-java/7.11.0/cucumber-java-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-core/7.11.0/cucumber-core-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-gherkin/7.11.0/cucumber-gherkin-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.11.0/cucumber-gherkin-messages-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/messages/21.0.1/messages-21.0.1.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/tag-expressions/5.0.1/tag-expressions-5.0.1.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-expressions/16.1.1/cucumber-expressions-16.1.1.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/datatable/7.11.0/datatable-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-plugin/7.11.0/cucumber-plugin-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/docstring/7.11.0/docstring-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/html-formatter/20.2.1/html-formatter-20.2.1.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/junit-xml-formatter/0.1.0/junit-xml-formatter-0.1.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/ci-environment/9.1.0/ci-environment-9.1.0.jar:/Users/ramyanchelva/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-junit/7.11.0/cucumber-junit-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-cucumber7-jvm/2.24.0/allure-cucumber7-jvm-2.24.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-java-commons/2.24.0/allure-java-commons-2.24.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-model/2.24.0/allure-model-2.24.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-junit4/2.24.0/allure-junit4-2.24.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-test-filter/2.24.0/allure-test-filter-2.24.0.jar:"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="CA"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/ramyanchelva/Desktop/rbc-selenium-project/target/surefire/surefirebooter-20260320135450852_3.jar /Users/ramyanchelva/Desktop/rbc-selenium-project/target/surefire 2026-03-20T13-54-50_378-jvmRun1 surefire-20260320135450852_1tmp surefire_0-20260320135450852_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/ramyanchelva/Desktop/rbc-selenium-project/target/test-classes:/Users/ramyanchelva/Desktop/rbc-selenium-project/target/classes:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-java/4.21.0/selenium-java-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-api/4.21.0/selenium-api-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.21.0/selenium-chrome-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.21.0/selenium-chromium-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-json/4.21.0/selenium-json-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.21.0/selenium-manager-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v123/4.21.0/selenium-devtools-v123-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v124/4.21.0/selenium-devtools-v124-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v125/4.21.0/selenium-devtools-v125-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v85/4.21.0/selenium-devtools-v85-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.21.0/selenium-edge-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.21.0/selenium-firefox-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-http/4.21.0/selenium-http-4.21.0.jar:/Users/ramyanchelva/.m2/repository/dev/failsafe/failsafe/3.3.2/failsafe-3.3.2.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.21.0/selenium-ie-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.21.0/selenium-remote-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/com/google/guava/guava/33.2.0-jre/guava-33.2.0-jre.jar:/Users/ramyanchelva/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/Users/ramyanchelva/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/ramyanchelva/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/Users/ramyanchelva/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/Users/ramyanchelva/.m2/repository/com/google/errorprone/error_prone_annotations/2.26.1/error_prone_annotations-2.26.1.jar:/Users/ramyanchelva/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/semconv/opentelemetry-semconv/1.25.0-alpha/opentelemetry-semconv-1.25.0-alpha.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-api/1.38.0/opentelemetry-api-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-context/1.38.0/opentelemetry-context-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.38.0/opentelemetry-exporter-logging-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.38.0/opentelemetry-sdk-common-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.38.0/opentelemetry-sdk-extension-autoconfigure-spi-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.38.0/opentelemetry-sdk-extension-autoconfigure-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-api-incubator/1.38.0-alpha/opentelemetry-api-incubator-1.38.0-alpha.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.38.0/opentelemetry-sdk-trace-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.38.0/opentelemetry-sdk-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.38.0/opentelemetry-sdk-metrics-1.38.0.jar:/Users/ramyanchelva/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.38.0/opentelemetry-sdk-logs-1.38.0.jar:/Users/ramyanchelva/.m2/repository/net/bytebuddy/byte-buddy/1.14.15/byte-buddy-1.14.15.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-os/4.21.0/selenium-os-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/apache/commons/commons-exec/1.4.0/commons-exec-1.4.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.21.0/selenium-safari-driver-4.21.0.jar:/Users/ramyanchelva/.m2/repository/org/seleniumhq/selenium/selenium-support/4.21.0/selenium-support-4.21.0.jar:/Users/ramyanchelva/.m2/repository/io/github/bonigarcia/webdrivermanager/5.8.0/webdrivermanager-5.8.0.jar:/Users/ramyanchelva/.m2/repository/org/slf4j/slf4j-api/2.0.12/slf4j-api-2.0.12.jar:/Users/ramyanchelva/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java/3.3.6/docker-java-3.3.6.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java-core/3.3.6/docker-java-core-3.3.6.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java-api/3.3.6/docker-java-api-3.3.6.jar:/Users/ramyanchelva/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar:/Users/ramyanchelva/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar:/Users/ramyanchelva/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar:/Users/ramyanchelva/.m2/repository/org/bouncycastle/bcpkix-jdk18on/1.76/bcpkix-jdk18on-1.76.jar:/Users/ramyanchelva/.m2/repository/org/bouncycastle/bcprov-jdk18on/1.76/bcprov-jdk18on-1.76.jar:/Users/ramyanchelva/.m2/repository/org/bouncycastle/bcutil-jdk18on/1.76/bcutil-jdk18on-1.76.jar:/Users/ramyanchelva/.m2/repository/org/slf4j/jcl-over-slf4j/1.7.30/jcl-over-slf4j-1.7.30.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java-transport-httpclient5/3.3.6/docker-java-transport-httpclient5-3.3.6.jar:/Users/ramyanchelva/.m2/repository/com/github/docker-java/docker-java-transport/3.3.6/docker-java-transport-3.3.6.jar:/Users/ramyanchelva/.m2/repository/net/java/dev/jna/jna/5.13.0/jna-5.13.0.jar:/Users/ramyanchelva/.m2/repository/org/brotli/dec/0.1.2/dec-0.1.2.jar:/Users/ramyanchelva/.m2/repository/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar:/Users/ramyanchelva/.m2/repository/org/apache/commons/commons-compress/1.26.1/commons-compress-1.26.1.jar:/Users/ramyanchelva/.m2/repository/commons-codec/commons-codec/1.16.1/commons-codec-1.16.1.jar:/Users/ramyanchelva/.m2/repository/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar:/Users/ramyanchelva/.m2/repository/org/apache/httpcomponents/client5/httpclient5/5.2.1/httpclient5-5.2.1.jar:/Users/ramyanchelva/.m2/repository/org/apache/httpcomponents/core5/httpcore5/5.2/httpcore5-5.2.jar:/Users/ramyanchelva/.m2/repository/org/apache/httpcomponents/core5/httpcore5-h2/5.2/httpcore5-h2-5.2.jar:/Users/ramyanchelva/.m2/repository/junit/junit/4.13.2/junit-4.13.2.jar:/Users/ramyanchelva/.m2/repository/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-java/7.11.0/cucumber-java-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-core/7.11.0/cucumber-core-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-gherkin/7.11.0/cucumber-gherkin-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.11.0/cucumber-gherkin-messages-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/messages/21.0.1/messages-21.0.1.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/tag-expressions/5.0.1/tag-expressions-5.0.1.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-expressions/16.1.1/cucumber-expressions-16.1.1.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/datatable/7.11.0/datatable-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-plugin/7.11.0/cucumber-plugin-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/docstring/7.11.0/docstring-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/html-formatter/20.2.1/html-formatter-20.2.1.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/junit-xml-formatter/0.1.0/junit-xml-formatter-0.1.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/ci-environment/9.1.0/ci-environment-9.1.0.jar:/Users/ramyanchelva/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/cucumber-junit/7.11.0/cucumber-junit-7.11.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-cucumber7-jvm/2.24.0/allure-cucumber7-jvm-2.24.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-java-commons/2.24.0/allure-java-commons-2.24.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-model/2.24.0/allure-model-2.24.0.jar:/Users/ramyanchelva/.m2/repository/io/cucumber/gherkin/26.2.0/gherkin-26.2.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-junit4/2.24.0/allure-junit4-2.24.0.jar:/Users/ramyanchelva/.m2/repository/io/qameta/allure/allure-test-filter/2.24.0/allure-test-filter-2.24.0.jar:"/>
+    <property name="allure.results.directory" value="/Users/ramyanchelva/Desktop/rbc-selenium-project/target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/ramyanchelva"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/jdk-21.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/ramyanchelva/Desktop/rbc-selenium-project"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/ramyanchelva/Desktop/rbc-selenium-project/target/surefire/surefirebooter-20260320135450852_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
+    <property name="user.name" value="ramyanchelva"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="12.6"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="/Users/ramyanchelva/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="/var/folders/nl/0rgmyh7s3t9cj79nc17zy4gc0000gn/T/"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="/Users/ramyanchelva/Desktop/rbc-selenium-project"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/ramyanchelva/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="Page loads in English by default" classname="Language Toggle" time="10.498">
+    <system-out><![CDATA[
+Scenario: Page loads in English by default            # src/test/resources/features/language.feature:6
+  Given the user is on the RBC home page              # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  Then the page title should contain "RBC Royal Bank" # com.fdmgroup.rbc.stepdefinitions.LanguageSteps.thePageTitleShouldContain(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Mar 20, 2026 1:55:00 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:00 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Language toggle button is visible on the home page" classname="Language Toggle" time="6.574">
+    <system-out><![CDATA[
+Scenario: Language toggle button is visible on the home page # src/test/resources/features/language.feature:9
+  Given the user is on the RBC home page                     # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  Then the language toggle should be displayed               # com.fdmgroup.rbc.stepdefinitions.LanguageSteps.theLanguageToggleShouldBeDisplayed()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:04 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:04 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Refreshing the page keeps the same URL" classname="Language Toggle" time="4.39">
+    <system-out><![CDATA[
+Scenario: Refreshing the page keeps the same URL # src/test/resources/features/language.feature:12
+  Given the user is on the RBC home page         # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user refreshes the page               # com.fdmgroup.rbc.stepdefinitions.LanguageSteps.theUserRefreshesThePage()
+  Then the URL should contain "rbcroyalbank.com" # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUrlShouldContain(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:10 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:10 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Navigating directly to language versions shows correct title #1" classname="Language Toggle" time="4.384">
+    <system-out><![CDATA[
+Scenario Outline: Navigating directly to language versions shows correct title # src/test/resources/features/language.feature:22
+  Given the user is on the RBC home page                                       # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user navigates to "https://www.rbcroyalbank.com/personal.html"      # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserNavigatesTo(java.lang.String)
+  Then the page title should contain "RBC Royal Bank"                          # com.fdmgroup.rbc.stepdefinitions.LanguageSteps.thePageTitleShouldContain(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:15 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:15 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Navigating directly to language versions shows correct title #2" classname="Language Toggle" time="4.8">
+    <system-out><![CDATA[
+Scenario Outline: Navigating directly to language versions shows correct title # src/test/resources/features/language.feature:23
+  Given the user is on the RBC home page                                       # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user navigates to "https://www.rbcroyalbank.com/fr/personal.html"   # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserNavigatesTo(java.lang.String)
+  Then the page title should contain "RBC"                                     # com.fdmgroup.rbc.stepdefinitions.LanguageSteps.thePageTitleShouldContain(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:19 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:19 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Branch locator heading is visible after scrolling" classname="Navigation and Page Interactions" time="3.504">
+    <system-out><![CDATA[
+Scenario: Branch locator heading is visible after scrolling # src/test/resources/features/navigation.feature:6
+  Given the user is on the RBC home page                    # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user scrolls to the bottom of the page           # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserScrollsToTheBottomOfThePage()
+  Then the branch locator heading should be displayed       # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theBranchLocatorHeadingShouldBeDisplayed()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:24 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:24 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Branch search input accepts text" classname="Navigation and Page Interactions" time="5.742">
+    <system-out><![CDATA[
+Scenario: Branch search input accepts text                # src/test/resources/features/navigation.feature:10
+  Given the user is on the RBC home page                  # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user scrolls to the bottom of the page         # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserScrollsToTheBottomOfThePage()
+  And the user types "Toronto" into the branch search     # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserTypesIntoBranchSearch(java.lang.String)
+  Then the branch search should redirect to the maps page # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theBranchSearchShouldRedirectToMapsPage()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:27 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:27 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Footer contains key links" classname="Navigation and Page Interactions" time="4.653">
+    <system-out><![CDATA[
+Scenario: Footer contains key links                         # src/test/resources/features/navigation.feature:15
+  Given the user is on the RBC home page                    # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user scrolls to the bottom of the page           # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserScrollsToTheBottomOfThePage()
+Footer link 0: Investor Relations
+Footer link 1: Media Newsroom
+Footer link 2: Economics
+Footer link 3: Careers at RBC
+Footer link 4: Apply Online
+Footer link 5: Branch & ATM Locator
+Footer link 6: Voluntary Codes & Public Commitments
+Footer link 7: 1-800-769-2511
+Footer link 8: Foreign Exchange
+Footer link 9: Rates
+Footer link 10: Mortgage Rates
+Footer link 11: Mutual Funds
+Footer link 12: Canada Deposit Insurance Corporation Member Info
+Footer link 13: 
+  Then the footer should contain a "Legal" link             # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theFooterShouldContainLink(java.lang.String)
+Footer link 0: Investor Relations
+Footer link 1: Media Newsroom
+Footer link 2: Economics
+Footer link 3: Careers at RBC
+Footer link 4: Apply Online
+Footer link 5: Branch & ATM Locator
+Footer link 6: Voluntary Codes & Public Commitments
+Footer link 7: 1-800-769-2511
+Footer link 8: Foreign Exchange
+Footer link 9: Rates
+Footer link 10: Mortgage Rates
+Footer link 11: Mutual Funds
+Footer link 12: Canada Deposit Insurance Corporation Member Info
+Footer link 13: 
+  And the footer should contain a "Privacy & Security" link # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theFooterShouldContainLink(java.lang.String)
+Footer link 0: Investor Relations
+Footer link 1: Media Newsroom
+Footer link 2: Economics
+Footer link 3: Careers at RBC
+Footer link 4: Apply Online
+Footer link 5: Branch & ATM Locator
+Footer link 6: Voluntary Codes & Public Commitments
+Footer link 7: 1-800-769-2511
+Footer link 8: Foreign Exchange
+Footer link 9: Rates
+Footer link 10: Mortgage Rates
+Footer link 11: Mutual Funds
+Footer link 12: Canada Deposit Insurance Corporation Member Info
+Footer link 13: 
+  And the footer should contain an "Accessibility" link     # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theFooterShouldContainAnLink(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:33 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:33 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="User can expand an accordion section" classname="Navigation and Page Interactions" time="5.696">
+    <system-out><![CDATA[
+Scenario: User can expand an accordion section          # src/test/resources/features/navigation.feature:21
+  Given the user is on the RBC home page                # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user clicks the "Buying a Home" accordion    # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserClicksTheAccordion(java.lang.String)
+  Then the "Buying a Home" accordion should be expanded # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theAccordionShouldBeExpanded(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:38 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:38 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Hovering over nav items reveals dropdown menus #1" classname="Navigation and Page Interactions" time="5.637">
+    <system-out><![CDATA[
+Scenario Outline: Hovering over nav items reveals dropdown menus # src/test/resources/features/navigation.feature:31
+  Given the user is on the RBC home page                         # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user hovers over the "Accounts" nav link              # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserHoversOverTheNavLink(java.lang.String)
+Panel: mm-accounts aria-hidden: null
+  Then a dropdown menu should appear for "Accounts"              # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.aDropdownMenuShouldAppearFor(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:44 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:44 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Hovering over nav items reveals dropdown menus #2" classname="Navigation and Page Interactions" time="4.705">
+    <system-out><![CDATA[
+Scenario Outline: Hovering over nav items reveals dropdown menus # src/test/resources/features/navigation.feature:32
+  Given the user is on the RBC home page                         # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user hovers over the "Credit Cards" nav link          # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserHoversOverTheNavLink(java.lang.String)
+Panel: mm-credit-cards aria-hidden: null
+  Then a dropdown menu should appear for "Credit Cards"          # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.aDropdownMenuShouldAppearFor(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:49 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:49 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Hovering over nav items reveals dropdown menus #3" classname="Navigation and Page Interactions" time="4.952">
+    <system-out><![CDATA[
+Scenario Outline: Hovering over nav items reveals dropdown menus # src/test/resources/features/navigation.feature:33
+  Given the user is on the RBC home page                         # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user hovers over the "Mortgages" nav link             # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserHoversOverTheNavLink(java.lang.String)
+Panel: mm-mortgages aria-hidden: null
+  Then a dropdown menu should appear for "Mortgages"             # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.aDropdownMenuShouldAppearFor(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:54 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:54 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Hovering over nav items reveals dropdown menus #4" classname="Navigation and Page Interactions" time="4.711">
+    <system-out><![CDATA[
+Scenario Outline: Hovering over nav items reveals dropdown menus # src/test/resources/features/navigation.feature:34
+  Given the user is on the RBC home page                         # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user hovers over the "Investments" nav link           # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserHoversOverTheNavLink(java.lang.String)
+Panel: mm-investments aria-hidden: null
+  Then a dropdown menu should appear for "Investments"           # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.aDropdownMenuShouldAppearFor(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:55:59 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:55:59 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Multiple accordion sections can be expanded #1" classname="Navigation and Page Interactions" time="5.61">
+    <system-out><![CDATA[
+Scenario Outline: Multiple accordion sections can be expanded # src/test/resources/features/navigation.feature:42
+  Given the user is on the RBC home page                      # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user clicks the "Buying a Home" accordion          # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserClicksTheAccordion(java.lang.String)
+  Then the "Buying a Home" accordion should be expanded       # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theAccordionShouldBeExpanded(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:04 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:04 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Multiple accordion sections can be expanded #2" classname="Navigation and Page Interactions" time="5.625">
+    <system-out><![CDATA[
+Scenario Outline: Multiple accordion sections can be expanded # src/test/resources/features/navigation.feature:43
+  Given the user is on the RBC home page                      # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user clicks the "Retirement Planning" accordion    # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserClicksTheAccordion(java.lang.String)
+  Then the "Retirement Planning" accordion should be expanded # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theAccordionShouldBeExpanded(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:09 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:09 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Multiple accordion sections can be expanded #3" classname="Navigation and Page Interactions" time="6.186">
+    <system-out><![CDATA[
+Scenario Outline: Multiple accordion sections can be expanded # src/test/resources/features/navigation.feature:44
+  Given the user is on the RBC home page                      # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user clicks the "New to Canada" accordion          # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theUserClicksTheAccordion(java.lang.String)
+  Then the "New to Canada" accordion should be expanded       # com.fdmgroup.rbc.stepdefinitions.NavigationSteps.theAccordionShouldBeExpanded(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:15 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:15 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Sign In button is visible on the home page" classname="Sign In" time="3.509">
+    <system-out><![CDATA[
+Scenario: Sign In button is visible on the home page # src/test/resources/features/signin.feature:6
+  Given the user is on the RBC home page             # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  Then the Sign In button should be displayed        # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theSignInButtonShouldBeDisplayed()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:21 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:21 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Clicking Sign In redirects to the secure sign in page" classname="Sign In" time="6.714">
+    <system-out><![CDATA[
+Scenario: Clicking Sign In redirects to the secure sign in page # src/test/resources/features/signin.feature:9
+  Given the user is on the RBC home page                        # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user clicks the Sign In button                       # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserClicksTheSignInButton()
+  Then the URL should contain "secure.royalbank.com"            # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUrlShouldContain(java.lang.String)
+  And the sign in page title should be correct                  # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theSignInPageTitleShouldBeCorrect()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:24 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:24 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Failed sign in with invalid credentials shows an error" classname="Sign In" time="12.154">
+    <system-out><![CDATA[
+Scenario: Failed sign in with invalid credentials shows an error # src/test/resources/features/signin.feature:14
+  Given the user is on the RBC home page                         # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user clicks the Sign In button                        # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserClicksTheSignInButton()
+Entered username: wronguser
+Clicked: Next
+Entered password
+Sign in flow error: stale element reference: stale element not found in the current frame
+  (Session info: chrome=146.0.7680.153)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '12.6', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [65839811be6915cd0d94ed174cda45d2, getElementText {id=f.DFED6187219486EDEBB2DA5B560D2413.d.47907D554BA422D62D0FF49219B39B27.e.44}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.153, chrome: {chromedriverVersion: 146.0.7680.153 (85fd829a1b2..., userDataDir: /var/folders/nl/0rgmyh7s3t9...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51608}, goog:processID: 70744, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:51608/devtoo..., se:cdpVersion: 146.0.7680.153, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on mac (65839811be6915cd0d94ed174cda45d2)] -> xpath: //*[contains(@class,'signinNextBtn')]]
+Session ID: 65839811be6915cd0d94ed174cda45d2
+  And the user attempts to sign in with invalid credentials      # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserAttemptsToSignInWithInvalidCredentials()
+Error message: We’re expecting a different answer.
+Please try again.
+  Then an error message should be displayed on the sign in page  # com.fdmgroup.rbc.stepdefinitions.SignInSteps.anErrorMessageShouldBeDisplayedOnTheSignInPage()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:31 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:31 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Leaving username blank and clicking Next shows an error" classname="Sign In" time="6.939">
+    <system-out><![CDATA[
+Scenario: Leaving username blank and clicking Next shows an error # src/test/resources/features/signin.feature:19
+  Given the user is on the RBC home page                          # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user clicks the Sign In button                         # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserClicksTheSignInButton()
+Clicked: Next
+  And the user clicks Next without entering a username            # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserClicksNextWithoutEnteringAUsername()
+Error message: Please enter a valid client card or username
+  Then an error message should be displayed on the sign in page   # com.fdmgroup.rbc.stepdefinitions.SignInSteps.anErrorMessageShouldBeDisplayedOnTheSignInPage()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:44 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:44 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Sign In button is accessible from multiple RBC pages #1" classname="Sign In" time="5.404">
+    <system-out><![CDATA[
+Scenario Outline: Sign In button is accessible from multiple RBC pages           # src/test/resources/features/signin.feature:30
+  Given the user is on the RBC home page                                         # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user navigates to "https://www.rbcroyalbank.com/mortgages/index.html" # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserNavigatesTo(java.lang.String)
+  Then the Sign In button should be displayed                                    # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theSignInButtonShouldBeDisplayed()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:50 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:50 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Sign In button is accessible from multiple RBC pages #2" classname="Sign In" time="4.958">
+    <system-out><![CDATA[
+Scenario Outline: Sign In button is accessible from multiple RBC pages              # src/test/resources/features/signin.feature:31
+  Given the user is on the RBC home page                                            # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user navigates to "https://www.rbcroyalbank.com/credit-cards/index.html" # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserNavigatesTo(java.lang.String)
+  Then the Sign In button should be displayed                                       # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theSignInButtonShouldBeDisplayed()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:56:56 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:56:56 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Sign In button is accessible from multiple RBC pages #3" classname="Sign In" time="6.216">
+    <system-out><![CDATA[
+Scenario Outline: Sign In button is accessible from multiple RBC pages             # src/test/resources/features/signin.feature:32
+  Given the user is on the RBC home page                                           # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserIsOnTheRBCHomePage()
+  When the user navigates to "https://www.rbcroyalbank.com/investments/index.html" # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theUserNavigatesTo(java.lang.String)
+  Then the Sign In button should be displayed                                      # com.fdmgroup.rbc.stepdefinitions.SignInSteps.theSignInButtonShouldBeDisplayed()
+]]></system-out>
+    <system-err><![CDATA[Mar 20, 2026 1:57:01 P.M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Mar 20, 2026 1:57:01 P.M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.153. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.21.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
