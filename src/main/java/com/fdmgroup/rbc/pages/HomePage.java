@@ -12,6 +12,7 @@ import java.util.List;
 
 public class HomePage extends BasePage {
     
+    // By ID since xPath is unsafe with just one character
     @FindBy(id="q")
     private WebElement branchSearchInput;
 
